@@ -12,7 +12,7 @@
       <h1>🍁 かえで</h1>
       <ul>
         <li>🎧 <b>自己紹介</b>: ただの音楽を聴くのが好きなやつ</li>
-        <li>かえでの 愛發電(已停用): https://afdian.com/a/kaedeNKD <li>
+        <li>かえでの 愛發電(已停用, 如仍進行付款日後產生經濟損失概不負責): https://afdian.com/a/kaedeNKD <li>
       </ul>
     </td>
   </tr>
